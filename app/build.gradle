@@ -1,0 +1,4 @@
+plugins { id 'com.android.application' }
+android { namespace 'br.com.hqremote'; compileSdk 35
+ defaultConfig { applicationId 'br.com.hqremote'; minSdk 23; targetSdk 32; versionCode 1; versionName '0.1' }
+}
